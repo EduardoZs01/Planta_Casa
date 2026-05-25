@@ -1,0 +1,62 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+.casa{
+    display: grid; /*serve para ativar o display grid do meu codigo*/
+    height: 100vh;
+    grid-template-columns: 0.5fr 1fr 1fr 1.2fr 1fr;
+
+    grid-template-areas: 
+    "corredor . . . ."
+    "corredor cozinha sala corredor2 ."
+    "corredor cozinha sala quarto garagem"
+    "corredor cozinha sala quarto garagem"
+    "corredor . . . ."
+    ;
+    gap:15px;
+}
+.corredor{
+    grid-area: corredor;
+    background-color:#fbfee5;
+    font-size: 30px;
+    padding-top:280px;
+}
+.corredor2{
+    grid-area: corredor2;
+    background-color: #c91842;
+    font-size: 30px;
+    justify-content: center;
+    text-align: center;
+}
+.cozinha{
+    grid-area: cozinha;
+    background-color:#98173d;
+    font-size: 30px;
+    justify-content: center;
+    text-align: center;
+}
+.sala{
+    grid-area:sala;
+    background-color: #25232d;
+    color: white;
+    font-size: 30px;
+    justify-content: center;
+    text-align: center;
+}
+.quarto{
+    grid-area: quarto;
+    background-color: #a8e7ca;
+    font-size: 30px;
+    justify-content: center;
+    text-align: center;
+}
+.garagem{
+    grid-area: garagem;
+    background-color: #240000;
+    color: white;
+    font-size: 30px;
+    justify-content: center;
+    text-align: center;
+}
